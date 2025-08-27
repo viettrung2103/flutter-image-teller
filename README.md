@@ -1,6 +1,9 @@
-# camera_test
+# Image Teller
 
-A new Flutter project.
+This project is for the summer course in Metropolia 2025. Using Flutter to buil a mobile application.
+
+## Introduction
+People takes photo to store the memory onto the physical world. However, over the long time, when a owner looks at the photos again, he might not rememeber what happened when the photo was taken. This app solves that problem. By implementing AI to generate the description to the photos, each photo will contain story of its own where user will not forget.
 
 ## Getting Started
 
